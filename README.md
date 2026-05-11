@@ -1,4 +1,4 @@
-# TP2 Flutter - Layout Fiche Profil 👤
+#  Flutter - Layout Fiche Profil 👤
 
 Une application Flutter réalisée dans le cadre du TP2, démontrant la création de layouts avancés à travers une page de profil utilisateur complète.
 
